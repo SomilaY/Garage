@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#10151A"
+        android:pathData="M31,10 L77,10 A21,21 0,0 1,98 31 L98,77 A21,21 0,0 1,77 98 L31,98 A21,21 0,0 1,10 77 L10,31 A21,21 0,0 1,31 10 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="1"
+        android:pathData="M31,10 L77,10 A21,21 0,0 1,98 31 L98,77 A21,21 0,0 1,77 98 L31,98 A21,21 0,0 1,10 77 L10,31 A21,21 0,0 1,31 10 Z">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="12"
+                android:startY="12"
+                android:endX="96"
+                android:endY="96">
+                <item android:offset="0" android:color="#263A3D" />
+                <item android:offset="0.52" android:color="#172126" />
+                <item android:offset="1" android:color="#102B2A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#00000000"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M70.4,38.4 C66.3,34.3 61.4,32.7 54.8,32.7 C41.7,32.7 33.5,41.7 33.5,54 C33.5,66.3 41.7,75.3 54.8,75.3 L63,75.3 C70.4,75.3 73.7,71.2 73.7,63.8 L73.7,57.3 L57.3,57.3">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="30"
+                android:startY="30"
+                android:endX="80"
+                android:endY="80">
+                <item android:offset="0" android:color="#FFFFFF" />
+                <item android:offset="0.55" android:color="#E7ECF3" />
+                <item android:offset="1" android:color="#AEBBD0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
