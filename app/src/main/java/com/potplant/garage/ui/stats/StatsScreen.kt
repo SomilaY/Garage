@@ -109,7 +109,19 @@ fun StatsScreen(viewModel: StatsViewModel = hiltViewModel()) {
                 FilterChip(
                     selected = metric == option,
                     onClick = { metric = option },
-                    label = { Text(option.label(units)) }
+                    label = { Text(option.label(units)) },
+                    colors = FilterChipDefaults.filterChipColors(
+                        selectedContainerColor = AccentPrimary.copy(alpha = 0.18f),
+                        selectedLabelColor = AccentSecondary,
+                        containerColor = CardSurface,
+                        labelColor = TextSecondary
+                    ),
+                    border = FilterChipDefaults.filterChipBorder(
+                        enabled = true,
+                        selected = metric == option,
+                        borderColor = TextSecondary.copy(alpha = 0.35f),
+                        selectedBorderColor = AccentPrimary.copy(alpha = 0.65f)
+                    )
                 )
             }
         }

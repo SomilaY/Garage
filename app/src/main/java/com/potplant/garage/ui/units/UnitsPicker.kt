@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -33,7 +34,19 @@ fun UnitsPicker(
                 FilterChip(
                     selected = settings.system == option,
                     onClick = { onSystemChange(option) },
-                    label = { Text(option.label) }
+                    label = { Text(option.label) },
+                    colors = FilterChipDefaults.filterChipColors(
+                        selectedContainerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.18f),
+                        selectedLabelColor = MaterialTheme.colorScheme.secondary,
+                        containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                        labelColor = MaterialTheme.colorScheme.onSurfaceVariant
+                    ),
+                    border = FilterChipDefaults.filterChipBorder(
+                        enabled = true,
+                        selected = settings.system == option,
+                        borderColor = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.35f),
+                        selectedBorderColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.65f)
+                    )
                 )
             }
         }
@@ -50,7 +63,19 @@ fun UnitsPicker(
                 FilterChip(
                     selected = settings.currencyCode == option.code,
                     onClick = { onCurrencyChange(option.code) },
-                    label = { Text("${option.symbol}  ${option.code}") }
+                    label = { Text("${option.symbol}  ${option.code}") },
+                    colors = FilterChipDefaults.filterChipColors(
+                        selectedContainerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.18f),
+                        selectedLabelColor = MaterialTheme.colorScheme.secondary,
+                        containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                        labelColor = MaterialTheme.colorScheme.onSurfaceVariant
+                    ),
+                    border = FilterChipDefaults.filterChipBorder(
+                        enabled = true,
+                        selected = settings.currencyCode == option.code,
+                        borderColor = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.35f),
+                        selectedBorderColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.65f)
+                    )
                 )
             }
         }
